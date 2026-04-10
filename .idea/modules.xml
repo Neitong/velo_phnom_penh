@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/velo_phnom_penh.iml" filepath="$PROJECT_DIR$/velo_phnom_penh.iml" />
+      <module fileurl="file://$PROJECT_DIR$/android/velo_phnom_penh_android.iml" filepath="$PROJECT_DIR$/android/velo_phnom_penh_android.iml" />
+    </modules>
+  </component>
+</project>
